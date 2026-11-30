@@ -1,0 +1,79 @@
+# StarksSecurity Optional Integrations Configurations
+# This file configures optional integrations with other plugins.
+# All integrations are properly isolated - the plugin works without any of them.
+
+integrations:
+  # PlaceholderAPI integration
+  placeholderapi:
+    enabled: false
+    description: "Provides placeholders for use in other plugins and server software"
+    placeholders:
+      - "starkssecurity_violations_{player}" - Returns violation count for a player
+      - "starkssecurity_status_{player}" - Returns security status (CLEAN/SUSPICIOUS/FLAGGED/INVESTIGATED)
+      - "starkssecurity_lastviolation_{player}" - Returns timestamp of last violation
+      - "starkssecurity_checks_{player}" - Returns flagged check IDs
+
+  # LuckPerms integration
+  luckperms:
+    enabled: false
+    description: "Provides advanced permission management and group hierarchies"
+    permissions:
+      import-from-luckperms: true
+      use-luckperms-groups: true
+      default-override: "starkssecurity.punish.none"
+
+  # ProtocolLib integration
+  protocollib:
+    enabled: false
+    description: "Enhanced packet event handling and monitoring"
+    features:
+      enhanced-packet-parsing: true
+      additional-event-tracing: true
+      extended-hook-support: true
+
+  # PacketEvents integration
+  packetevents:
+    enabled: false
+    description: "High-performance packet event system"
+    features:
+      high-frequency-packet-handling: true
+      low-latency-event-dispatch: true
+      enhanced-decoding: true
+
+  # Discord Webhook integration
+  discord:
+    enabled: false
+    description: "Discord webhook notifications for staff alerts"
+    webhook-url: ""  # Set via /starkssecurity config discord-url <url>
+    features:
+      alert-notifications: true
+      violation-notifications: true
+      ban-notifications: true
+      webhook-username: "StarksSecurity"
+      webhook-icon: ""
+
+  # Dependency detection
+  dependencies:
+    placeholderapi:
+      jar: "PlaceholderAPI.jar"
+      class: "me.clip.placeholderapi.PlaceholderAPI"
+    luckperms:
+      jar: "LuckPerms.jar"
+      class: "com.github.luckperms.api.LuckPerms"
+    protocollib:
+      jar: "ProtocolLib.jar"
+      class: "com.destroystokyo.protocol.ProtocolLibrary"
+    packetevents:
+      jar: "PacketEvents.jar"
+      class: "org.pancakelabs.packetevents.api.PacketEvents"
+    discord:
+      jar: "discovery.discord-webhooks-3.x.x.jar"
+      class: "top.leokr.disco.DiscordWebhooks"
+
+  # Fallback settings
+  fallbacks:
+    if-no-protocollib: "use-basic-event-listener"
+    if-no-packetevents: "use-standard-packet-listener"
+    if-no-discord: "send-to-console-and-online-staff"
+    if-no-luckperms: "use-default-permission-nodes"
+    if-no-placeholders: "use-custom-placeholders"

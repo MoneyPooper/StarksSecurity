@@ -1,0 +1,68 @@
+# StarksSecurity Performance Monitoring Configurations
+# This file defines performance monitoring settings, thresholds, and reporting.
+
+performance:
+  # Monitoring settings
+  monitoring:
+    enabled: true
+    tps-sample-interval: 20
+    tps-window: 100
+    cpu-sample-interval: 60
+    cpu-window: 100
+    memory-sample-interval: 60
+    memory-window: 100
+
+  # Thresholds for alerts
+  thresholds:
+    tps-low: 15.0
+    tps-critical: 10.0
+    cpu-warning: 80.0
+    cpu-critical: 90.0
+    memory-warning: 80.0
+    memory-critical: 90.0
+    thread-count-warning: 200
+    thread-count-critical: 300
+
+  # TPS history retention
+  history:
+    tps-retention: 600  # 10 minutes at 20ms intervals
+    cpu-retention: 300  # 30 minutes at 60s intervals
+    memory-retention: 300  # 30 minutes at 60s intervals
+
+  # Reporting intervals
+  reporting:
+    broadcast-tps-drop: true
+    broadcast-cpu-spike: true
+    broadcast-memory-spike: true
+    interval-minutes: 5
+
+  # Performance check specific settings
+  checks:
+    "server-stability":
+      enabled: true
+      resource-sample-interval: 30
+      resource-retention: 200
+      monitor-plugins: true
+      monitor-threads: true
+      monitor-connections: true
+
+  # Metrics to track
+  metrics:
+    tps: true
+    cpu: true
+    memory: true
+    thread-count: true
+    gc-count: true
+    gc-time: true
+    connection-count: true
+    entity-count: true
+    chunk-count: true
+
+  # Alert cooldowns per metric type
+  cooldowns:
+    tps-low: 300000  # 5 minutes
+    tps-critical: 60000  # 1 minute
+    cpu-high: 300000  # 5 minutes
+    cpu-critical: 60000  # 1 minute
+    memory-high: 300000  # 5 minutes
+    memory-critical: 60000  # 1 minute

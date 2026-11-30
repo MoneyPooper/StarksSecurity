@@ -1,0 +1,54 @@
+plugins {
+    id 'java'
+    id 'application'
+    id 'groovy'
+}
+
+group = 'com.starkssecurity'
+version = '1.0.0'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+application {
+    mainClass = 'com.starkssecurity.bootstrap.StarksSecurityMain'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // Bukkit API
+    compileOnly 'org.bukkit:bukkit:1.21.4-R0.1-SNAPSHOT'
+
+    // YAML handling
+    implementation 'org.yaml:snakeyaml:2.1'
+
+    // JSON handling
+    implementation 'com.google.code.gson:gson:2.10.1'
+
+    // Logging
+    implementation 'org.apache.logging.log4j:log4j-api:2.23.1'
+    implementation 'org.apache.logging.log4j:log4j-core:2.23.1'
+
+    // Testing
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.mockito:mockito-core:5.5.0'
+
+    // Optional integrations
+    implementation 'com.zaxxer.hikari:HikariCP:5.0.1'
+
+    // Collection utilities
+    implementation 'commons-collections3:commons-collections3:3.2.1'
+}
+
+// Exclude problematic dependencies
+exclusion {
+    group 'org.codehaus.groovy.modules.http'
+    group 'org.apache.httpcomponents'
+}
+
+applicationDefaultJvmArgs = ['-Xmx1G', '-ea']

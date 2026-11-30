@@ -1,0 +1,140 @@
+# StarksSecurity Check Configurations
+# This file defines configuration for all detection checks.
+# Each check can be individually enabled/disabled, and thresholds can be tuned.
+# Changes require a /starkssecurity reload to take effect.
+
+checks:
+  # Movement Security Checks
+  movement:
+    enabled: true
+    name: "Movement Security"
+    category: "movement"
+    alert-threshold: 0.65
+    severity-threshold: 0.50
+    punish-threshold: 5
+    violation-decay-rate: 0.95
+    decay-interval-ms: 5000
+    max-confidence-history: 20
+    punishments:
+      - WARNING
+      - KICK
+      - BAN
+    description: "Detects flight, speed hacks, and impossible movement patterns"
+
+  combat:
+    enabled: true
+    name: "Combat Security"
+    category: "combat"
+    alert-threshold: 0.65
+    severity-threshold: 0.50
+    punish-threshold: 5
+    violation-decay-rate: 0.95
+    decay-interval-ms: 10000
+    max-confidence-history: 20
+    punishments:
+      - WARNING
+      - KICK
+      - BAN
+    description: "Detects reach anomalies, attack frequency, and combat exploits"
+
+  packet:
+    enabled: true
+    name: "Packet Security"
+    category: "packet"
+    alert-threshold: 0.65
+    severity-threshold: 0.50
+    punish-threshold: 5
+    violation-decay-rate: 0.95
+    decay-interval-ms: 10000
+    max-confidence-history: 20
+    punishments:
+      - WARNING
+      - KICK
+      - BAN
+    description: "Detects packet floods, malformed packets, and spoofing"
+
+  exploit:
+    enabled: true
+    name: "Exploit Security"
+    category: "exploit"
+    alert-threshold: 0.65
+    severity-threshold: 0.50
+    punish-threshold: 5
+    violation-decay-rate: 0.95
+    decay-interval-ms: 60000
+    max-confidence-history: 20
+    punishments:
+      - WARNING
+      - KICK
+      - BAN
+    description: "Detects protocol exploits, world manipulation, and client exploitation"
+
+  bot:
+    enabled: true
+    name: "Bot Detection"
+    category: "bot"
+    alert-threshold: 0.65
+    severity-threshold: 0.50
+    punish-threshold: 5
+    violation-decay-rate: 0.95
+    decay-interval-ms: 15000
+    max-confidence-history: 20
+    punishments:
+      - WARNING
+      - KICK
+      - BAN
+    description: "Detects bot-like behavior patterns and automation"
+
+  chat:
+    enabled: true
+    name: "Chat Security"
+    category: "chat"
+    alert-threshold: 0.65
+    severity-threshold: 0.50
+    punish-threshold: 5
+    violation-decay-rate: 0.90
+    decay-interval-ms: 15000
+    max-confidence-history: 20
+    punishments:
+      - WARNING
+      - KICK
+      - BAN
+    description: "Detects spam, profanity, threats, and suspicious links"
+
+  "server-stability":
+    enabled: true
+    name: "Server Stability"
+    category: "server-stability"
+    alert-threshold: 0.65
+    severity-threshold: 0.50
+    punish-threshold: 5
+    violation-decay-rate: 0.95
+    decay-interval-ms: 30000
+    max-confidence-history: 20
+    punishments:
+      - NONE
+      - WARNING
+    description: "Detects resource anomalies, thread issues, and connection stability"
+
+  warning:
+    enabled: true
+    name: "Warning Detection"
+    category: "warning"
+    alert-threshold: 0.50
+    severity-threshold: 0.30
+    punish-threshold: 3
+    violation-decay-rate: 0.85
+    decay-interval-ms: 10000
+    max-confidence-history: 20
+    punishments:
+      - WARNING
+    description: "Detects pattern buildup and near-threshold indicators"
+
+# Global settings applied to all checks when not explicitly set
+global-settings:
+  default-alert-threshold: 0.65
+  default-severity-threshold: 0.50
+  default-punish-threshold: 5
+  default-violation-decay-rate: 0.95
+  default-decay-interval-ms: 60000
+  default-max-confidence-history: 20

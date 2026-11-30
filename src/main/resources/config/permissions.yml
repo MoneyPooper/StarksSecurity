@@ -1,0 +1,84 @@
+# StarksSecurity Permission Nodes
+# This file defines all permission nodes used by the plugin.
+# Nodes are organized by functionality and have default assignments.
+
+permissions:
+  # Admin override and bypass nodes
+  admin:
+    override: "starkssecurity.admin.override"
+    bypass: "starkssecurity.admin.bypass"
+    description: "Admin override permissions"
+
+  # Alert permission nodes
+  alerts:
+    all: "starkssecurity.alerts.all"
+    default: "starkssecurity.alerts.default"
+    flight: "starkssecurity.alerts.flight"
+    speed: "starkssecurity.alerts.speed"
+    reach: "starkssecurity.alerts.reach"
+    invalid-movement: "starkssecurity.alerts.invalid-movement"
+    combat: "starkssecurity.alerts.combat"
+    packet: "starkssecurity.alerts.packet"
+    exploit: "starkssecurity.alerts.exploit"
+    bot: "starkssecurity.alerts.bot"
+    chat: "starkssecurity.alerts.chat"
+    "server-stability": "starkssecurity.alerts.server-stability"
+    warning: "starkssecurity.alerts.warning"
+    description: "Alert delivery permission nodes"
+
+  # Punishment permission nodes
+  punish:
+    all: "starkssecurity.punish.all"
+    none: "starkssecurity.punish.none"
+    warning: "starkssecurity.punish.warning"
+    kick: "starkssecurity.punish.kick"
+    ban: "starkssecurity.punish.ban"
+    temporary-ban: "starkssecurity.punish.temporary-ban"
+    description: "Punishment execution permission nodes"
+
+  # Check viewing and modification permissions
+  checks:
+    view: "starkssecurity.checks.view"
+    modify: "starkssecurity.checks.modify"
+    description: "Check viewing and modification permissions"
+
+  # Bypass permissions
+  bypass:
+    self: "starkssecurity.bypass.self"
+    others: "starkssecurity.bypass.others"
+    description: "Bypass permissions for specific scenarios"
+
+  # General permissions
+  info: "starkssecurity.info"
+  status: "starkssecurity.status"
+  version: "starkssecurity.version"
+  reload: "starkssecurity.reload"
+  diagnostics: "starkssecurity.diagnostics"
+  modules: "starkssecurity.modules"
+  config: "starkssecurity.config"
+  report: "starkssecurity.report"
+  storage: "starkssecurity.storage"
+  performance: "starkssecurity.performance"
+  exemptions: "starkssecurity.exemptions"
+  inspections: "starkssecurity.inspections"
+
+  # Integration permissions (for optional integrations)
+  integrations:
+    placeholders: "starkssecurity.integrations.placeholderapi"
+    luckperms: "starkssecurity.integrations.luckperms"
+    protollib: "starkssecurity.integrations.protocollib"
+    packetevents: "starkssecurity.integrations.packetevents"
+    discord: "starkssecurity.integrations.discord"
+    description: "Optional integration permission nodes"
+
+  # Player-specific exemptions
+  "self": "starkssecurity.bypass.self"
+  "others": "starkssecurity.bypass.others"
+
+  # Default groups receive these by default
+  default-group:
+    - "starkssecurity.alerts.default"
+    - "starkssecurity.punish.none"
+    - "starkssecurity.checks.view"
+    - "starkssecurity.info"
+    - "starkssecurity.status"

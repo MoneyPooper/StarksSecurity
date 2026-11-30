@@ -1,0 +1,138 @@
+# StarksSecurity Message Configurations
+# This file defines all user-facing and staff messages used by the plugin.
+
+messages:
+  # Command messages
+  commands:
+    help:
+      title: "§l§eStarksSecurity Commands"
+      subtitle: "§7v${plugin_version}"
+      header: "§lAvailable commands:"
+      footer: ""
+      # /starkssecurity help output
+      reload: "§aPlugin reloaded successfully."
+      status_online: "§aStarksSecurity is §eonline§a."
+      status_offline: "§cStarksSecurity is §coffline§c."
+      status_loading: "§eStarksSecurity is §7loading§7..."
+      version: "§eStarksSecurity §7v${plugin_version}"
+      info_title: "§l§eStarksSecurity Information"
+      info_description: "§7A comprehensive Minecraft server security plugin."
+      info_features: "§7Includes: movement, combat, packet, exploit, bot, chat, and server stability security."
+    status:
+      online: "§aOnline§r - §7Version ${version}"
+      offline: "§cOffline§r"
+      loading: "§7Loading..."
+      checks-enabled: "§aChecks enabled: ${count}"
+      violations-recorded: "§aViolations recorded: ${count}"
+    version:
+      out-of-date: "§cOutdated version! §7Current: ${current}, yours: ${yours}"
+      up-to-date: "§aYou are running the latest version §7(v${version})"
+      unknown: "§7Version information unavailable"
+    info:
+      description: "§7StarksSecurity - Complete server security plugin"
+      author: "§7Author: Stark Development"
+      platform: "§7Platform: Paper MC"
+    inspect:
+      title: "§l§ePlayer Inspection"
+      subtitle: "§7Inspecting player security status"
+      no-data: "§cNo security data available for this player."
+      clean: "§a§lCLEAN§r - No violations detected"
+      suspicious: "§e§lSUSPICIOUS§r - Minor anomalies detected"
+      flagged: "§c§lFLAGGED§r - Significant violations detected"
+      investigated: "§d§lINVESTIGATED§r - Under investigation"
+      check-details: "§7Check details:"
+      violation-count: "§7Violations: ${count}"
+      last-violation: "§7Last violation: %time%"
+    alerts:
+      title: "§l§eStaff Alerts"
+      enabled: "§aAlerts enabled"
+      disabled: "§cAlerts disabled"
+      no-alerts: "§7No active alerts"
+      cooldown: "§6On cooldown - try again in %time%"
+    checks:
+      title: "§l§eCheck Status"
+      enabled: "§aEnabled"
+      disabled: "§cDisabled"
+      total: "§7Total checks: ${count}"
+    violations:
+      title: "§l§eViolations"
+      history: "§7Violation history"
+      exemptions: "§7Exemptions"
+      no-violations: "§cNo violations recorded"
+    history:
+      title: "§l§eViolation History"
+      no-history: "§cNo violation history available"
+      player: "§7Player: %player%"
+      check: "§7Check: %check%"
+    exemptions:
+      title: "§l§eExemptions"
+      global: "§7Global exemptions: ${count}"
+      player: "§7Player exemptions: ${count}"
+      add: "§aExemption added for %node%"
+      remove: "§cExemption removed for %node%"
+    performance:
+      title: "§l§ePerformance"
+      tps: "§7TPS: %tps%"
+      tps-history: "§7TPS history: %history%"
+      memory: "§7Memory: %memory%"
+      cpu: "§7CPU: %cpu%"
+    modules:
+      title: "§l§eModule Status"
+      enabled: "§aEnabled§r - %name%"
+      disabled: "§cDisabled§r - %name%"
+    config:
+      title: "§l§eConfiguration"
+      reloaded: "§aConfiguration reloaded successfully."
+      error: "§cConfiguration reload failed."
+    storage:
+      title: "§l§eStorage"
+      saved: "§aData saved successfully."
+      loaded: "§aData loaded successfully."
+      corrupted: "§cStorage file corruption detected and repaired."
+      backup-created: "§aBackup created: %file%"
+
+  # Punishment messages
+  punishments:
+    warning: "§6You have been issued a warning for: %reason%"
+    kick: "§cYou have been kicked from the server for: %reason%"
+    ban: "§cYou have been banned from the server for: %reason%"
+    temp-ban: "§cYou have been temporarily banned for: %reason% (%duration%)"
+    unban: "§aYou have been unbanned from the server."
+    exempted: "§aYou are exempt from this check's punishment."
+    immunity: "§6You are immune to this check's punishments."
+
+  # Alert messages
+  alerts:
+    sent: "§aStaff alert sent for %player% (%check% - %confidence%%)"
+    sent-private: "§7Private alert sent to staff for %player% (%check%)"
+    cooldown: "§6Alert is on cooldown. Try again in %time%"
+    filtered: "§6Alert filtered - too similar to recent alerts"
+    permission-denied: "§cYou don't have permission to receive this alert"
+
+  # Detection messages
+  detection:
+    violation: "§6Security violation detected: %check% (%confidence%%%)"
+    pattern-buildup: "§7Pattern buildup detected: %check% (%confidence%%%)"
+    near-threshold: "§7Near threshold activity: %check% (%confidence%%%)"
+    cumulative: "§7Cumulative indicators: %check% (%confidence%%%)"
+    suspicious: "§eSuspicious pattern: %check% (%confidence%%%)"
+    cleared: "§aViolation cleared for %player% (%check%)"
+
+  # System messages
+  system:
+    loading: "§7Loading StarksSecurity..."
+    enabling: "§eEnabling StarksSecurity..."
+    disabling: "§cDisabling StarksSecurity..."
+    error-general: "§cAn error occurred: %message%"
+    error-permission: "§cYou don't have permission to %action%"
+    error-unknown-check: "§cUnknown check: %check%"
+    feature-disabled: "§6Feature disabled: %feature%"
+    feature-enabled: "§aFeature enabled: %feature%"
+
+  # Integration messages
+  integrations:
+    placeholders-not-found: "§6PlaceholderAPI not found - some features unavailable"
+    luckperms-not-found: "§6LuckPerms not found - default permissions used"
+    protollib-not-found: "§6ProtocolLib not found - packet features limited"
+    packetevents-not-found: "§6PacketEvents not found - packet detection limited"
+    discord-not-connected: "§6Discord webhook not connected - alerts go to console only"

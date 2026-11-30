@@ -1,0 +1,77 @@
+# StarksSecurity Punishment Configurations
+# This file defines escalation logic, duration settings, and punishment rules.
+
+punishments:
+  # Escalation ladder from lowest to highest severity
+  escalation-ladder:
+    - NONE
+    - WARNING
+    - KICK
+    - BAN
+    - TEMPORARY_BAN
+
+  # Default punishment for each severity level
+  default-punishments:
+    NONE: "NONE"
+    WARNING: "WARNING"
+    KICK: "KICK"
+    BAN: "BAN"
+    TEMPORARY_BAN: "TEMPORARY_BAN"
+
+  # Escalation rules based on violation count vs punish-threshold
+  escalation-rules:
+    # Less than threshold/2: No action
+    threshold-half: "Below half the punish-threshold, no punishment applies."
+    # Less than threshold: WARNING
+    below-threshold: "Below punish-threshold, issue WARNING."
+    # At or above threshold: KICK
+    at-threshold: "At punish-threshold, issue KICK."
+    # At or above 2x threshold: BAN
+    double-threshold: "At 2x punish-threshold, issue BAN."
+    # Permanent ban for extreme cases
+    permanent: "Extreme violations may result in permanent ban."
+
+  # Temporary ban duration settings
+  temporary-ban:
+    durations:
+      1h: "1 hour"
+      6h: "6 hours"
+      24h: "24 hours"
+      7d: "7 days"
+      30d: "30 days"
+    default-duration: "1h"
+    max-duration: "30d"
+    stackable: false
+
+  # Punishment conditions
+  conditions:
+    # Minimum confidence required before punishment
+    min-confidence: 0.50
+    # Minimum severity threshold before punishment
+    min-severity: 0.30
+    # Check must be enabled for punishment to apply
+    check-enabled: true
+    # Exemptions override punishment
+    exemptions-override: true
+
+  # Alert triggers by punishment level
+  alert-triggers:
+    WARNING: true
+    KICK: true
+    BAN: true
+    TEMPORARY_BAN: true
+    NONE: false
+
+  # Broadcast settings
+  broadcast:
+    on-kick: true
+    on-ban: true
+    on-temporary-ban: true
+    on-warning: false
+
+  # Log entries
+  logging:
+    enabled: true
+    include-evidence: true
+    include-metadata: true
+    retention-days: 30

@@ -1,0 +1,164 @@
+# StarksSecurity Protection Configurations
+# This file defines punishment and protection settings for all checks.
+# Escalation logic, exemption handling, and alert configuration.
+
+protections:
+  # General protection settings
+  general:
+    default-punishment-severity: WARNING
+    default-alert-enabled: true
+    global-alert-threshold: 0.65
+    alert-cooldown-flight: 60000
+    alert-cooldown-speed: 60000
+    alert-cooldown-reach: 120000
+    alert-cooldown-invalid-movement: 120000
+    alert-cooldown-default: 300000
+
+  # Movement protection settings
+  movement:
+    enabled: true
+    punish-escalation:
+      - NONE
+      - WARNING
+      - KICK
+      - BAN
+      - TEMPORARY_BAN
+    ban-duration-temp: "1h"
+    kick-if-banned: false
+    alert-on-warning: true
+    alert-on-kick: true
+    alert-on-ban: true
+
+  # Combat protection settings
+  combat:
+    enabled: true
+    punish-escalation:
+      - NONE
+      - WARNING
+      - KICK
+      - BAN
+      - TEMPORARY_BAN
+    ban-duration-temp: "30m"
+    kick-if-banned: false
+    alert-on-warning: true
+    alert-on-kick: true
+    alert-on-ban: true
+
+  # Packet protection settings
+  packet:
+    enabled: true
+    punish-escalation:
+      - NONE
+      - WARNING
+      - KICK
+      - BAN
+      - TEMPORARY_BAN
+    ban-duration-temp: "45m"
+    kick-if-banned: false
+    alert-on-warning: true
+    alert-on-kick: true
+    alert-on-ban: true
+
+  # Exploit protection settings
+  exploit:
+    enabled: true
+    punish-escalation:
+      - NONE
+      - WARNING
+      - KICK
+      - BAN
+      - TEMPORARY_BAN
+    ban-duration-temp: "2h"
+    kick-if-banned: false
+    alert-on-warning: true
+    alert-on-kick: true
+    alert-on-ban: true
+
+  # Bot detection settings
+  bot:
+    enabled: true
+    punish-escalation:
+      - NONE
+      - WARNING
+      - KICK
+      - BAN
+      - TEMPORARY_BAN
+    ban-duration-temp: "1h"
+    kick-if-banned: false
+    alert-on-warning: true
+    alert-on-kick: true
+    alert-on-ban: true
+
+  # Chat security settings
+  chat:
+    enabled: true
+    punish-escalation:
+      - NONE
+      - WARNING
+      - KICK
+      - BAN
+      - TEMPORARY_BAN
+    ban-duration-temp: "30m"
+    kick-if-banned: false
+    alert-on-warning: true
+    alert-on-kick: true
+    alert-on-ban: true
+
+  # Server stability settings
+  "server-stability":
+    enabled: true
+    punish-escalation:
+      - NONE
+      - WARNING
+    ban-duration-temp: "10m"
+    kick-if-banned: false
+    alert-on-warning: true
+    alert-on-kick: false
+    alert-on-ban: false
+
+  # Warning detection settings
+  warning:
+    enabled: true
+    punish-escalation:
+      - NONE
+      - WARNING
+    ban-duration-temp: "5m"
+    kick-if-banned: false
+    alert-on-warning: true
+    alert-on-kick: false
+    alert-on-ban: false
+
+# Punishment severity definitions
+severities:
+  NONE:
+    name: "No Action"
+    display: "No punishment applied"
+    alert: false
+  WARNING:
+    name: "Warning"
+    display: "Player receives warning"
+    alert: true
+  KICK:
+    name: "Kick"
+    display: "Player is kicked from server"
+    alert: true
+  BAN:
+    name: "Ban"
+    display: "Player is banned from server"
+    alert: true
+  TEMPORARY_BAN:
+    name: "Temporary Ban"
+    display: "Player is temporarily banned"
+    alert: true
+    default-duration: "1h"
+
+# Exemption settings
+exemptions:
+  global:
+    - "starkssecurity.alerts.all"
+    - "starkssecurity.punish.none"
+    - "starkssecurity.checks.view"
+    - "starkssecurity.checks.modify"
+  player-specific:
+    - "starkssecurity.bypass.self"
+    - "starkssecurity.bypass.others"

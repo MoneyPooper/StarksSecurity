@@ -1,0 +1,102 @@
+# StarksSecurity Alert Configurations
+# This file defines alert delivery settings, cooldowns, and filtering rules.
+
+alerts:
+  # Global alert settings
+  global:
+    enabled: true
+    global-alert-threshold: 0.65
+    max-alerts-per-minute: 50
+    cooldown-override-staff: "starkssecurity.admin.override"
+
+  # Check-specific alert cooldowns (in milliseconds)
+  cooldowns:
+    flight: 60000
+    speed: 60000
+    reach: 120000
+    invalid-movement: 120000
+    combat: 120000
+    packet: 120000
+    exploit: 120000
+    bot: 120000
+    chat: 120000
+    "server-stability": 300000
+    warning: 60000
+
+  # Permission requirements for alert delivery
+  permissions:
+    all: "starkssecurity.alerts.all"
+    default: "starkssecurity.alerts.default"
+    override: "starkssecurity.admin.override"
+    bypass-self: "starkssecurity.bypass.self"
+    bypass-others: "starkssecurity.bypass.others"
+
+  # Alert categories and their default behaviors
+  categories:
+    movement:
+      enabled: true
+      default-severity: WARNING
+      description: "Staff alerts for flight/speed/hack movement detection"
+    combat:
+      enabled: true
+      default-severity: WARNING
+      description: "Staff alerts for combat exploit detection"
+    packet:
+      enabled: true
+      default-severity: WARNING
+      description: "Staff alerts for packet flood/spoofing detection"
+    exploit:
+      enabled: true
+      default-severity: WARNING
+      description: "Staff alerts for protocol/exploit detection"
+    bot:
+      enabled: true
+      default-severity: WARNING
+      description: "Staff alerts for bot detection"
+    chat:
+      enabled: true
+      default-severity: WARNING
+      description: "Staff alerts for chat security violation"
+    "server-stability":
+      enabled: true
+      default-severity: INFO
+      description: "Server stability alerts (less urgent)"
+    warning:
+      enabled: true
+      default-severity: INFO
+      description: "Warning-level indicator alerts"
+
+  # Staff delivery channels
+  delivery:
+    broadcast:
+      enabled: true
+      format: "%player% %check% %confidence% %description%"
+      target: "online-staff"
+    private:
+      enabled: true
+      format: "[%check%] %player% - %description%"
+      target: "online-mod-plus"
+    webhook:
+      enabled: false
+      url: ""
+      format: "%player% - %check% - %confidence%"
+    console:
+      enabled: true
+      format: "[STARKS] %player% | %check% | %confidence% | %description%"
+
+  # Alert message template
+  template:
+    prefix: "§c[STARKSSECURITY ALERT]§r"
+    format: "%prefix% §7Player: %player%§7 | §6Check: %check%%r | §6Confidence: %confidence%%r | %description%"
+    inline:
+      - "%prefix% §7Player: %player%"
+      - "§7Check: %check%"
+      - "§7Confidence: %confidence%"
+      - "§7Description: %description%"
+      - "§7Time: %timestamp%"
+
+  # Alert history retention
+  history:
+    max-entries: 1000
+    retention-days: 30
+    include-evidence: true

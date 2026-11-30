@@ -1,0 +1,196 @@
+{
+  "StarksSecurity": {
+    "src\\main\\java\\com\\starkssecurity\\bootstrap\\StarksSecurityMain.java": [
+      {
+        "date": "2026-11-30T12:40:51.228Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 6
+      }
+    ],
+    "src\\test\\java\\com\\starkssecurity\\core\\network\\CombatReadingTest.java": [
+      {
+        "date": "2026-11-30T13:10:37.839Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 16
+      }
+    ],
+    "src\\main\\java\\com\\starkssecurity\\core\\detection\\DetectionEngine.java": [
+      {
+        "date": "2026-11-30T13:13:29.429Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 62
+      },
+      {
+        "date": "2026-11-30T13:13:42.020Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 11
+      },
+      {
+        "date": "2026-11-30T13:14:15.196Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 25
+      },
+      {
+        "date": "2026-11-30T13:14:39.863Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 34
+      }
+    ],
+    "src\\test\\java\\com\\starkssecurity\\core\\network\\MovementReadingTest.java": [
+      {
+        "date": "2026-11-30T13:28:55.554Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 50
+      }
+    ],
+    "src\\test\\java\\com\\starkssecurity\\readings\\ChatReadingTest.java": [
+      {
+        "date": "2026-11-30T13:35:14.443Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 66
+      }
+    ],
+    "src\\main\\java\\com\\starkssecurity\\api\\PlayerAPI.java": [
+      {
+        "date": "2026-11-30T14:00:21.481Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 32
+      },
+      {
+        "date": "2026-11-30T14:00:23.220Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 33
+      }
+    ],
+    "src\\test\\java\\com\\starkssecurity\\checks\\BotCheckTest.java": [
+      {
+        "date": "2026-11-30T14:12:07.233Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 12
+      }
+    ],
+    "src\\main\\java\\com\\starkssecurity\\core\\network\\ChatEvent.java": [
+      {
+        "date": "2026-11-30T14:37:54.178Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 159
+      },
+      {
+        "date": "2026-11-30T14:37:59.971Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 6
+      }
+    ],
+    "src\\main\\java\\com\\starkssecurity\\alert\\AlertManager.java": [
+      {
+        "date": "2026-11-30T15:14:04.386Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 5
+      }
+    ],
+    "src\\main\\java\\com\\starkssecurity\\commands\\SecurityCommandCompleter.java": [
+      {
+        "date": "2026-11-30T15:24:53.179Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 112
+      }
+    ],
+    "src\\main\\java\\com\\starkssecurity\\checks\\ExploitCheck.java": [
+      {
+        "date": "2026-11-30T16:05:29.094Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 42
+      },
+      {
+        "date": "2026-11-30T16:06:30.801Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 62
+      }
+    ],
+    "README.md": [
+      {
+        "date": "2026-11-30T16:08:33.135Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 3
+      },
+      {
+        "date": "2026-11-30T16:09:24.126Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 52
+      },
+      {
+        "date": "2026-11-30T16:11:45.639Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 142
+      },
+      {
+        "date": "2026-11-30T16:12:16.099Z",
+        "user": {
+          "name": "MoneyPooper",
+          "email": "vr2zxgmail@gmail.com"
+        },
+        "timeSpent": 31
+      }
+    ]
+  }
+}
