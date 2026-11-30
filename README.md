@@ -203,7 +203,7 @@ Optional integrations are intended to remain independent of the core plugin.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/StarksSecurity.git
+git clone https://github.com/MoneyPooper/StarksSecurity.git
 cd StarksSecurity
 ```
 
@@ -237,11 +237,6 @@ StarksSecurity follows several core principles:
 - Administrative control should remain accessible.
 - Security systems should fail gracefully.
 
-## SentinelCore → StarksSecurity
-
-StarksSecurity is the successor to SentinelCore.
-
-It is not intended to be a simple feature update. It represents a complete architectural restart, with a new identity, expanded scope, and a substantially more ambitious engineering direction.
 
 ## Contributing
 
